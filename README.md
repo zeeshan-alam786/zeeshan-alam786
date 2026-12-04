@@ -1,9 +1,9 @@
 
-# 👋 Hi 👋, I'm Zeeshan 
+# 👋 Hi, I'm Zeeshan 
 
 ### 💻 A passionate Frontend Developer | Web Developer from India 🇮🇳
 
-📧 **Email Me:** [your-email@example.com](mailto:your-email@example.com) for collaboration, projects, or anything else. 😊
+📧 **Email Me:** [your-email@example.com](zeeshanalam1261@gmail.com) for collaboration, projects, or anything else. 😊
 
 ---
 
