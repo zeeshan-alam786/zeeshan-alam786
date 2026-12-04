@@ -1,4 +1,25 @@
 
+# 👋 Hi 👋, I'm Zeeshan 
+
+### 💻 A passionate Frontend Developer | Web Developer from India 🇮🇳
+
+📧 **Email Me:** [your-email@example.com](mailto:your-email@example.com) for collaboration, projects, or anything else. 😊
+
+---
+
+- 🔭 I'm currently working on: **Building exciting web development projects**
+- 🌱 I'm currently learning: **JavaScript, React.js & Advanced Frontend Development**
+- 👯 I'm looking to collaborate on: **Frontend Development & Open Source Projects**
+- 🤝 I'm looking for help with: **Improving my development skills and building real-world projects**
+- 💬 Ask me about: **HTML, CSS, JavaScript, Responsive Web Design**
+- 📫 How to reach me: **[LinkedIn](YOUR_LINKEDIN_URL)**
+- 👨‍💻 My Portfolio: **[Visit My Portfolio](YOUR_PORTFOLIO_URL)**
+- ⚡ Fun fact: **I love turning creative ideas into interactive web experiences!**
+
+---
+
+🔗 **Let's Connect and Build Something Amazing!** 🚀
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/zeeshan_alam_026) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://l.instagram.com/?u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fzeeshan-alam-9811b3371%3Futm_source%3Dshare%26utm_campaign%3Dshare_via%26utm_content%3Dprofile%26utm_medium%3Dandroid_app%26fbclid%3DPAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacL2fbpxL0Iv--Np-KK0JOspOw4pQ1hSucPOYHSntx0ZBUXrxzVu2pLj0Jvlw_aem_i0RbRSsmEQnmuAoxCjjy9g&e=AUBsoKqJXI65icZnQK2FE47UbAJvpX4qqcr_aWkDlyQlsgeiUfeRcedqriNJ4b3iHv9UkG6fjTreXQwLCBB_7Cs1MchIiT9XDozoi30sd3OGxAJxjoFCAzo0rprzNeNvTxkkUr4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zeeshanalam1261@gmail.com) 
 
