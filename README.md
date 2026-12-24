@@ -12,7 +12,7 @@
 - 👯 I'm looking to collaborate on: **Frontend Development & Open Source Projects**
 - 🤝 I'm looking for help with: **Improving my development skills and building real-world projects**
 - 💬 Ask me about: **HTML, CSS, JavaScript, Responsive Web Design**
-- 📫 How to reach me: **[LinkedIn](www.linkedin.com/in/md-zeeshan-alam-9811b3371)**
+- 📫 How to reach me: **[LinkedIn](www.linkedin.com/in/md-zeeshan-alam-9811b3371/)**
 - 👨‍💻 My Portfolio: **[Visit My Portfolio](https://zeeshan-alam786.github.io/portfolio/)**
 - ⚡ Fun fact: **I love turning creative ideas into interactive web experiences!**
 
